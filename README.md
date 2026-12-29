@@ -105,6 +105,43 @@ Process finished with exit code 0
 
 
 Question 4 - Abstraction
+CSV REPORT
+==========
+DCIT 205 Student Scores
+Student ID,Name,Course,Score
+10973456,"Ryan Reynolds","DCIT 205",85
+22325443,"Giselle Yeboah","DCIT 205",76
+34567890,"Portia Frimps","DCIT 205",91
+
+Total records: 3
+Generated on 2026-12-29
+
+MARKDOWN REPORT
+===============
+# DCIT 205 Student Scores
+
+| Student ID | Name | Course | Score |
+| --- | --- | --- | --- |
+| 10973456 | Ryan Reynolds | DCIT 205 | 85 |
+| 22325443 | Giselle Yeboah | DCIT 205 | 76 |
+| 34567890 | Portia Frimps | DCIT 205 | 91 |
+
+
+**Total records:** 3
+
+Generated on 2026-12-29
+
+SAVING REPORTS
+==============
+CSV report saved to: C:\Users\lenovo\IdeaProjects\dcit201-assignment2-php-22438791\q4-abstraction/output\student_scores.csv
+Markdown report saved to: C:\Users\lenovo\IdeaProjects\dcit201-assignment2-php-22438791\q4-abstraction/output\student_scores.md
+
+TESTING ABSTRACT CLASS
+======================
+ReportExporter cannot be instantiated: Cannot instantiate abstract class ReportExporter
+
+Process finished with exit code 0
+
 
 
 In your README.md questions:

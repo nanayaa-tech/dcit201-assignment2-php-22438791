@@ -5,9 +5,6 @@ declare(strict_types=1);
 // Question 4 - Abstraction
 
 
-require_once __DIR__ . '/Exportable.php';
-require_once __DIR__ . '/Timestampable.php';
-require_once __DIR__ . '/ReportExporter.php';
 require_once __DIR__ . '/CsvExporter.php';
 require_once __DIR__ . '/MarkdownExporter.php';
 require_once __DIR__ . '/saveReport.php';
