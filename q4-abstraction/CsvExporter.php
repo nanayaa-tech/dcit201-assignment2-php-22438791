@@ -26,7 +26,7 @@ class CsvExporter extends ReportExporter
 
         $formattedRow = stream_get_contents($stream);
         fclose($stream);
-
+git
         return rtrim($formattedRow === false ? '' : $formattedRow);
     }
 
