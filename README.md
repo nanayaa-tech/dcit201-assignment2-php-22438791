@@ -27,7 +27,7 @@ ACADEMIC RESULTS
 Course Count: 2
 Average Score: 79.50
 DCIT 201 Grade: A
-MATH 121 Grade: B
+STAT 212 Grade: B
 Unknown Course Grade: N/A
 
 TESTING ENCAPSULATION
@@ -39,6 +39,28 @@ Process finished with exit code 0
 
 
 Question 2 - Inheritance
+CAMPUS SHOP PRODUCTS
+====================
+Don Simon Cranberry 1L (FD-001) - GHS 65.00 | Expires: 2026-03-19
+Sugar cubes (FD-002) - GHS 50.00 | Expires: 2027-06-30
+Bluetooth Speaker (EL-001) - GHS 300.00 | Warranty: 12 months
+Android Smartphone (PH-001) - GHS 3000.00 | Warranty: 24 months | Storage: 256 GB
+
+EXPIRY CHECK
+Don Simon Cranberry 1L expired? Yes
+Sugar cubes expired? No
+
+SMARTPHONE DISCOUNT
+Original price: GHS 3,000.00
+Price after 10% discount: GHS 2,700.00
+Android Smartphone (PH-001) - GHS 2700.00 | Warranty: 24 months | Storage: 256 GB
+
+INHERITANCE TEST
+Is SmartPhone a Product? Yes
+SmartPhone's direct parent class: ElectronicItem
+Is SmartPhone a subclass of Product? Yes
+
+Process finished with exit code 0
 
 
 

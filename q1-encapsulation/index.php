@@ -47,7 +47,7 @@ echo "Average Score: "
 echo "DCIT 201 Grade: "
     . $record->getGrade('DCIT 201') . PHP_EOL;
 
-echo "MATH 121 Grade: "
+echo "STAT 212 Grade: "
     . $record->getGrade('STAT 212') . PHP_EOL;
 
 echo "Unknown Course Grade: "
