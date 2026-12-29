@@ -147,13 +147,12 @@ Process finished with exit code 0
 In your README.md questions:
 Question 1
 
-Explain the difference between private and readonly, and why $studentId is public and readonly while $scores is private.
-
+Explain the difference between private and readonly, and why $studentId is public and readonly while $scores is private?
 private and readonly serve different purposes in PHP.
 -private controls visibility. A private property can only be accessed directly from within the class where it is declared.
 -readonly controls modification. A readonly property can be initialized once and cannot be reassigned afterwards.
-The $studentId property is public and readonly because other parts of the program need to access the student's ID, but the ID must not change after the StudentRecord object is created.
-The $scores property is private because scores should not be accessed or modified directly from outside the class. Instead, the addScore() method controls how scores are added and checks that they meet the required conditions.
+-The $studentId property is public and readonly because other parts of the program need to access the student's ID, but the ID must not change after the StudentRecord object is created.
+-The $scores property is private because scores should not be accessed or modified directly from outside the class. Instead, the addScore() method controls how scores are added and checks that they meet the required conditions.
 
 
 Question 2
@@ -176,8 +175,41 @@ The final keyword prevents subclasses from overriding that method. This ensures 
 
 Question 3
 
+Explain how checkout() gives a different result for each object although its code never changes?
+-The checkout() function gives different results because of polymorphism.
+-It accepts any object that implements the PaymentMethod interface. Each payment class provides its own implementation of the getName() and getFee() methods.
+-For example:
+MobileMoney calculates a fee of 1% of the payment amount.
+CardPayment calculates a fee of 2.5%.
+CashPayment charges no fee.
+BankTransfer charges a fixed fee of GHS 3.50.
+-When checkout() calls these methods, PHP executes the implementation belonging to the particular object passed to it.
+-Therefore, the same function produces different results without needing to check the object's class using if, switch or instanceof.
+
+What would you need to add, and what would you not need to change, to support a new payment type such as a gift voucher?
+-To support a gift voucher, I would create a new class called GiftVoucher that implements the PaymentMethod interface.
+-The class would provide its own implementations of getName() and getFee() according to the rules for gift voucher payments.
+-I would also add a GiftVoucher object to the $payments array in index.php.
+-I would not need to change the existing checkout() function or the other payment classes because they already follow the PaymentMethod interface.
+-This makes the program easier to extend and maintain
+
 
 Question 4
+
+Explain why export() is final while formatHeader() and formatRow() are abstract.
+-The export() method is final because it contains the common steps required to generate every report. These steps include creating the header, processing each row and adding the footer.
+-Making it final prevents subclasses from changing this overall process and ensures that all report exporters follow the same structure.
+-The formatHeader() and formatRow() methods are abstract because different report formats require different ways of displaying information.
+-For example, CsvExporter separates values using commas, while MarkdownExporter displays information using a Markdown table.
+-The abstract methods force each subclass to provide its own formatting implementation.
+
+Compare the roles of the interface, the abstract class and the trait in your solution.
+The three features have different responsibilities:
+Interface (Exportable): Defines the methods that every report exporter must provide, namely export() and getFileExtension(). It establishes a common contract for the classes.
+Abstract class (ReportExporter): Provides shared properties and methods for the different exporters. It implements the common export process while leaving the specific formatting methods for subclasses to implement.
+Trait (Timestampable): Provides a reusable stamp() method that generates a timestamp message. The ReportExporter class uses this trait to include the generation date in its reports.
+Together, these features reduce code duplication, encourage code reuse and make it easier to create additional report formats
+
 
 
 Usage Of AI Tools
