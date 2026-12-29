@@ -66,8 +66,55 @@ Process finished with exit code 0
 
 
 Question 3 - Polymorphism
+ONLINE CHECKOUT SYSTEM
+======================
+
+Payment Method: MTN Mobile Money (0244543421)
+Amount: GHS 200.00
+Fee: GHS 2.00
+Total: GHS 202.00
+----------------------
+
+Payment Method: Card ending in 2216
+Amount: GHS 200.00
+Fee: GHS 5.00
+Total: GHS 205.00
+----------------------
+
+Payment Method: Cash Payment
+Amount: GHS 200.00
+Fee: GHS 0.00
+Total: GHS 200.00
+----------------------
+
+Payment Method: GCB Bank Transfer
+Amount: GHS 200.00
+Fee: GHS 3.50
+Total: GHS 203.50
+----------------------
+
+TOTAL FEES
+===========
+Total fees collected: GHS 10.50
+
+TESTING INVALID MOBILE MONEY NUMBER
+===================================
+Mobile money payment created successfully.
+
+Process finished with exit code 0
+
+
 Question 4 - Abstraction
 
+
+In your README.md questions:
+Question 1
+
+Question 2
+
+Question 3
+
+Question 4
 
 
 Usage Of AI Tools
