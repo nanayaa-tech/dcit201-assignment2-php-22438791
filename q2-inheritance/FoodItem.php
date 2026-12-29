@@ -10,11 +10,12 @@ require_once __DIR__ . '/Product.php';
 class FoodItem extends Product
 {
     public function __construct(
-        string $name,
-        float $price,
-        string $sku,
+        string         $name,
+        float          $price,
+        string         $sku,
         private string $expiryDate
-    ) {
+    )
+    {
         $date = DateTimeImmutable::createFromFormat(
             '!Y-m-d',
             $expiryDate

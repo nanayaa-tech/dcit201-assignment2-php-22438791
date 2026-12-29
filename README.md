@@ -147,9 +147,35 @@ Process finished with exit code 0
 In your README.md questions:
 Question 1
 
+Explain the difference between private and readonly, and why $studentId is public and readonly while $scores is private.
+
+private and readonly serve different purposes in PHP.
+-private controls visibility. A private property can only be accessed directly from within the class where it is declared.
+-readonly controls modification. A readonly property can be initialized once and cannot be reassigned afterwards.
+The $studentId property is public and readonly because other parts of the program need to access the student's ID, but the ID must not change after the StudentRecord object is created.
+The $scores property is private because scores should not be accessed or modified directly from outside the class. Instead, the addScore() method controls how scores are added and checks that they meet the required conditions.
+
+
 Question 2
 
+Explain why SmartPhone can use $this->name but not $this->sku.
+-The $name property is declared as protected in the Product class. Protected properties can be accessed within the class and its subclasses.
+-Since SmartPhone inherits from ElectronicItem, which inherits from Product, it can access the protected $name property.
+-However, $sku is declared as private in Product. Private properties can only be accessed directly inside the class where they are declared. Therefore, SmartPhone cannot directly access $this->sku.
+-If SmartPhone needs the SKU, it can use the public getSku() method inherited from Product.
+
+Try to override getSku() in FoodItem, paste the error, and explain it.
+Fatal error: Cannot override final method Product::getSku() in C:\Users\lenovo\IdeaProjects\dcit201-assignment2-php-22438791\q2-inheritance\FoodItem.php on line 54
+Stack trace:
+#0 {main}
+Process finished with exit code 25
+
+Explanation: This happens because getSku() is declared as a final method in the Product class.
+The final keyword prevents subclasses from overriding that method. This ensures that the original implementation of getSku() remains unchanged in all subclasses.
+
+
 Question 3
+
 
 Question 4
 
